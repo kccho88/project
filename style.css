@@ -1,0 +1,646 @@
+/* 기본 스타일 초기화 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-image: 
+    linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6)),
+    url('images/header-bg.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  margin-top: 80px;
+}
+
+/* 헤더 스타일 */
+header {
+  background-color: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  padding: 1rem 0;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+}
+
+.header-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo h1 {
+  color: #DC143C;
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.language-selector {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.lang-btn {
+  background: none;
+  border: 1px solid #ddd;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 0.9rem;
+}
+
+.lang-btn:hover {
+  background-color: #f5f5f5;
+}
+
+.lang-btn.active {
+  background-color: #DC143C;
+  color: white;
+  border-color: #DC143C;
+}
+
+.login-btn {
+  background-color: #DC143C;
+  color: white;
+  border: none;
+  padding: 0.7rem 1.5rem;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+.login-btn:hover {
+  background-color: #B22222;
+}
+
+/* 본문 여백 (헤더 고정으로 인한) */
+body {
+  margin-top: 80px;
+}
+
+/* 메인 섹션 스타일 */
+.hero-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem;
+}
+
+.hero-content {
+  max-width: 600px;
+  color: white;
+}
+
+.hero-title {
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.hero-subtitle {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.hero-description {
+  font-size: 1.1rem;
+  margin-bottom: 2.5rem;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+  line-height: 1.6;
+}
+
+.subscription-form {
+  display: flex;
+  gap: 0;
+  max-width: 400px;
+  margin: 0 auto;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.email-input {
+  flex: 1;
+  padding: 1rem 1.5rem;
+  border: none;
+  font-size: 1rem;
+  outline: none;
+  background-color: white;
+}
+
+.email-input::placeholder {
+  color: #999;
+}
+
+.subscribe-btn {
+  background-color: #DC143C;
+  color: white;
+  border: none;
+  padding: 1rem 2rem;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  white-space: nowrap;
+}
+
+.subscribe-btn:hover {
+  background-color: #B22222;
+}
+
+/* 반응형 디자인 */
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 2.2rem;
+  }
+  
+  .hero-subtitle {
+    font-size: 1.2rem;
+  }
+  
+  .subscription-form {
+    flex-direction: column;
+    max-width: 300px;
+  }
+  
+  .email-input {
+    border-radius: 5px 5px 0 0;
+  }
+  
+  .subscribe-btn {
+    border-radius: 0 0 5px 5px;
+  }
+}
+
+/* 배너 섹션 스타일 */
+.banner-section {
+  background: linear-gradient(135deg, #6B1B47, #8B2755);
+  padding: 4rem 2rem;
+  text-align: center;
+  color: white;
+}
+
+.banner-content h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  font-weight: bold;
+}
+
+.banner-content p {
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+.banner-btn {
+  background-color: #DC143C;
+  color: white;
+  border: none;
+  padding: 1rem 2.5rem;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.banner-btn:hover {
+  background-color: #B22222;
+}
+
+/* 멤버십 섹션 스타일 */
+.membership-section {
+  background-color: #2C2C2C;
+  padding: 4rem 2rem;
+  color: white;
+}
+
+.membership-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.membership-left h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: white;
+}
+
+.testimonial {
+  background: linear-gradient(135deg, #6B1B47, #8B2755);
+  padding: 2rem;
+  border-radius: 10px;
+}
+
+.testimonial h3 {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+  font-weight: bold;
+}
+
+.testimonial p {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.membership-right img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* 반응형 디자인 - 배너 및 멤버십 */
+@media (max-width: 768px) {
+  .banner-content h2 {
+    font-size: 1.5rem;
+  }
+  
+  .membership-container {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .membership-left h2 {
+    font-size: 1.5rem;
+  }
+  
+  .testimonial {
+    padding: 1.5rem;
+  }
+}
+
+/* 선택 가이드 섹션 스타일 */
+.choice-guide-section {
+  background-color: #1a1a1a;
+  padding: 4rem 2rem;
+  color: white;
+}
+
+.choice-guide-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.choice-guide-container h2 {
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+  font-weight: bold;
+}
+
+.choice-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+}
+
+.choice-card {
+  background: linear-gradient(135deg, #2C2C54, #40407A);
+  padding: 2.5rem 1.5rem;
+  border-radius: 15px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.choice-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 30px rgba(220, 20, 60, 0.3);
+  border-color: #DC143C;
+}
+
+.card-icon {
+  font-size: 3rem;
+  color: #DC143C;
+  margin-bottom: 1.5rem;
+}
+
+.choice-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+  font-weight: bold;
+  color: white;
+}
+
+.choice-card p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #cccccc;
+}
+
+/* 반응형 디자인 - 선택 가이드 */
+@media (max-width: 1024px) {
+  .choice-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .choice-guide-container h2 {
+    font-size: 2rem;
+  }
+  
+  .choice-cards {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  
+  .choice-card {
+    padding: 2rem 1.5rem;
+  }
+}
+
+/* FAQ 섹션 스타일 */
+.faq-section {
+  background-color: #2C2C2C;
+  padding: 4rem 2rem;
+  color: white;
+}
+
+.faq-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.faq-container h2 {
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+  text-align: center;
+  font-weight: bold;
+}
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.faq-item {
+  border: 1px solid #444;
+  border-radius: 5px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.faq-item:hover {
+  border-color: #DC143C;
+}
+
+.faq-question {
+  background-color: #3C3C3C;
+  padding: 1.5rem 2rem;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background-color 0.3s ease;
+}
+
+.faq-question:hover {
+  background-color: #4C4C4C;
+}
+
+.faq-question span {
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.faq-question i {
+  color: #DC143C;
+  font-size: 1.2rem;
+  transition: transform 0.3s ease;
+}
+
+.faq-answer {
+  background-color: #1a1a1a;
+  padding: 0;
+  max-height: 0;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  border-top: 1px solid #DC143C;
+}
+
+.faq-answer p {
+  padding: 1.5rem 2rem;
+  margin: 0;
+  line-height: 1.6;
+  color: #cccccc;
+}
+
+.faq-answer p:not(:last-child) {
+  margin-bottom: 0.5rem;
+}
+
+/* FAQ 활성 상태 */
+.faq-item.active .faq-question i {
+  transform: rotate(45deg);
+}
+
+.faq-item.active .faq-answer {
+  max-height: 500px;
+  padding: 0;
+}
+
+/* 반응형 디자인 - FAQ */
+@media (max-width: 768px) {
+  .faq-container h2 {
+    font-size: 2rem;
+  }
+  
+  .faq-question {
+    padding: 1.2rem 1.5rem;
+  }
+  
+  .faq-question span {
+    font-size: 1rem;
+  }
+  
+  .faq-answer p {
+    padding: 1.2rem 1.5rem;
+  }
+}
+
+/* 이메일 문의 섹션 스타일 */
+.contact-section {
+  background-color: #1a1a1a;
+  padding: 3rem 2rem;
+  text-align: center;
+  color: white;
+}
+
+.contact-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.contact-container p {
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+  color: #cccccc;
+}
+
+.contact-form {
+  display: flex;
+  gap: 0;
+  max-width: 500px;
+  margin: 0 auto;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.contact-email-input {
+  flex: 1;
+  padding: 1rem 1.5rem;
+  border: none;
+  font-size: 1rem;
+  outline: none;
+  background-color: white;
+}
+
+.contact-email-input::placeholder {
+  color: #999;
+}
+
+.contact-btn {
+  background-color: #DC143C;
+  color: white;
+  border: none;
+  padding: 1rem 2rem;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  white-space: nowrap;
+}
+
+.contact-btn:hover {
+  background-color: #B22222;
+}
+
+/* 푸터 스타일 */
+footer {
+  background-color: #2C2C2C;
+  padding: 3rem 2rem 2rem;
+  color: white;
+  border-top: 1px solid #444;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 3rem;
+}
+
+.footer-links {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.footer-links a {
+  color: #cccccc;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #DC143C;
+}
+
+.footer-info p {
+  font-size: 0.9rem;
+  color: #999;
+  margin-bottom: 0.5rem;
+  line-height: 1.4;
+}
+
+.footer-right {
+  display: flex;
+  gap: 3rem;
+}
+
+.footer-contact h4,
+.footer-business h4 {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+  color: white;
+  font-weight: bold;
+}
+
+.footer-contact .phone {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #DC143C;
+  margin-bottom: 0.5rem;
+}
+
+.footer-contact .hours,
+.footer-business p {
+  font-size: 0.9rem;
+  color: #cccccc;
+  margin-bottom: 0.3rem;
+}
+
+/* 반응형 디자인 - 문의 및 푸터 */
+@media (max-width: 768px) {
+  .contact-form {
+    flex-direction: column;
+    max-width: 300px;
+  }
+  
+  .contact-email-input {
+    border-radius: 5px 5px 0 0;
+  }
+  
+  .contact-btn {
+    border-radius: 0 0 5px 5px;
+  }
+  
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .footer-links {
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+  
+  .footer-right {
+    flex-direction: column;
+    gap: 2rem;
+  }
+}
